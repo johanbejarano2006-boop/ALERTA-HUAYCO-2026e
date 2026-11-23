@@ -1,0 +1,13 @@
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\BackendApplication.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\config\SecurityConfig.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\controller\PruebaController.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\entity\Alerta.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\entity\RefugioTemporal.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\entity\Reporte.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\entity\Rol.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\entity\Usuario.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\repository\AlertaRepository.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\repository\RefugioTemporalRepository.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\repository\ReporteRepository.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\repository\RolRepository.java
+C:\Users\PC\Desktop\ALERTA-HUAYCO-2026-NUEVO\backend\src\main\java\com\alertahuayco\backend\repository\UsuarioRepository.java

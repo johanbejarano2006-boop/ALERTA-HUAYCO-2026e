@@ -1,0 +1,12 @@
+com\alertahuayco\backend\config\SecurityConfig.class
+com\alertahuayco\backend\repository\RefugioTemporalRepository.class
+com\alertahuayco\backend\repository\AlertaRepository.class
+com\alertahuayco\backend\repository\RolRepository.class
+com\alertahuayco\backend\entity\Rol.class
+com\alertahuayco\backend\repository\UsuarioRepository.class
+com\alertahuayco\backend\entity\Reporte.class
+com\alertahuayco\backend\BackendApplication.class
+com\alertahuayco\backend\entity\Usuario.class
+com\alertahuayco\backend\controller\PruebaController.class
+com\alertahuayco\backend\entity\RefugioTemporal.class
+com\alertahuayco\backend\entity\Alerta.class
