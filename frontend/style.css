@@ -1,0 +1,1116 @@
+
+/* =========================================
+   ALERTA HUAYCO 2026
+   PANEL SUPERVISOR
+========================================= */
+
+:root {
+  --azul-oscuro: #0f172a;
+  --azul-panel: #1e293b;
+  --rojo-alerta: #ef4444;
+  --fondo-panel: #f1f5f9;
+  --texto-panel: #1e293b;
+  --borde-panel: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body.pagina-supervisor {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--fondo-panel);
+  color: var(--texto-panel);
+}
+
+.pagina-supervisor [hidden] {
+  display: none !important;
+}
+
+/* PANTALLA DE CARGA */
+
+#pantallaCarga {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+  background: var(--azul-oscuro);
+  color: white;
+}
+
+#pantallaCarga h2 {
+  font-size: 28px;
+}
+
+#pantallaCarga a {
+  color: #93c5fd;
+}
+
+/* DISTRIBUCION PRINCIPAL */
+
+#panelSupervisor {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* MENU LATERAL */
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: var(--azul-oscuro);
+  color: white;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.sidebar-logo h2 {
+  font-size: 21px;
+  margin: 0 0 10px;
+  color: #fff;
+}
+
+.sidebar-logo span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-nav button {
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #cbd5e1;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar-nav button:hover {
+  background: var(--azul-panel);
+  color: white;
+}
+
+.sidebar-nav button.activo {
+  background: var(--rojo-alerta);
+  color: white;
+  font-weight: 600;
+}
+
+.btn-salir {
+  margin-top: auto;
+  padding: 14px;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-salir:hover {
+  background: #991b1b;
+}
+
+/* CONTENIDO */
+
+.contenido-supervisor {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+}
+
+.supervisor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.supervisor-header h1 {
+  font-size: 29px;
+  margin: 0 0 8px;
+}
+
+.supervisor-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.supervisor-perfil {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 13px 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px #0f172a0d;
+}
+
+.supervisor-perfil span {
+  font-size: 24px;
+}
+
+/* SECCIONES */
+
+.seccion-panel h2 {
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.seccion-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.seccion-encabezado button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 9px;
+  background: var(--rojo-alerta);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.seccion-encabezado button:hover {
+  background: #dc2626;
+}
+
+/* TARJETAS DEL DASHBOARD */
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid var(--borde-panel);
+  box-shadow: 0 5px 20px #0f172a08;
+  transition: 0.2s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px #0f172a12;
+}
+
+.dashboard-card h3 {
+  font-size: 16px;
+  margin: 0;
+  color: #64748b;
+}
+
+.dashboard-card p {
+  font-size: 40px;
+  font-weight: 800;
+  margin: 18px 0 0;
+  color: var(--azul-oscuro);
+}
+
+.dashboard-card:nth-child(1) {
+  border-top: 4px solid #ef4444;
+}
+
+.dashboard-card:nth-child(2) {
+  border-top: 4px solid #f59e0b;
+}
+
+.dashboard-card:nth-child(3) {
+  border-top: 4px solid #10b981;
+}
+
+/* BIENVENIDA */
+
+.dashboard-bienvenida {
+  background: linear-gradient(135deg, #1e293b, #334155);
+  color: white;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.dashboard-bienvenida h3 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+.dashboard-bienvenida p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+/* LISTAS */
+
+#listaAlertas,
+#listaReportes,
+#listaRefugios {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid var(--borde-panel);
+  min-height: 150px;
+  box-shadow: 0 5px 20px #0f172a08;
+}
+
+#listaAlertas p,
+#listaReportes p,
+#listaRefugios p {
+  color: #64748b;
+}
+
+/* MENSAJES */
+
+#mensajeSupervisor {
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE SUPERVISOR */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 210px;
+  }
+
+  .contenido-supervisor {
+    padding: 22px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  #panelSupervisor {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .sidebar-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .btn-salir {
+    margin-top: 0;
+  }
+
+  .contenido-supervisor {
+    padding: 20px 15px;
+  }
+
+  .supervisor-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .supervisor-header h1 {
+    font-size: 24px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================
+   ALERTA HUAYCO 2026 - PREMIUM UI
+   REGISTRO, LOGIN Y PANEL CIUDADANO
+========================================== */
+
+:root {
+  --ah-navy: #103a63;
+  --ah-blue: #1769b4;
+  --ah-blue-dark: #0d4f90;
+  --ah-orange: #f59e0b;
+  --ah-bg: #f3f7fc;
+  --ah-white: #ffffff;
+  --ah-text: #172b4d;
+  --ah-muted: #64748b;
+  --ah-line: #dfe7f1;
+  --ah-shadow: 0 18px 50px rgba(23, 55, 90, .10);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--ah-text);
+  background:
+    radial-gradient(
+      ellipse at 8% 10%,
+      rgba(23,105,180,.10),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 90% 85%,
+      rgba(245,158,11,.08),
+      transparent 35%
+    ),
+    var(--ah-bg);
+}
+
+/* OCULTAR SECCIONES */
+
+[hidden] {
+  display: none !important;
+}
+
+/* ==========================================
+   FORMULARIOS DE ACCESO
+========================================== */
+
+#registro,
+#login {
+  position: relative;
+  width: min(470px, calc(100% - 32px));
+  margin: 35px auto;
+  padding: 38px;
+  background: var(--ah-white);
+  border: 1px solid var(--ah-line);
+  border-radius: 24px;
+  box-shadow: var(--ah-shadow);
+  overflow: hidden;
+  animation: ahAparecer .45s ease both;
+}
+
+#registro::before,
+#login::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 6px;
+  background: linear-gradient(
+    90deg,
+    var(--ah-blue),
+    #20b6c7,
+    var(--ah-orange)
+  );
+}
+
+#registro h1,
+#registro h2,
+#login h1,
+#login h2 {
+  color: var(--ah-navy);
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 800;
+  letter-spacing: -.7px;
+  text-align: center;
+  margin: 4px 0 26px;
+}
+
+#registro form,
+#login form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#registro label,
+#login label,
+#formReporte label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #34465f;
+}
+
+#registro input,
+#login input,
+#formReporte input,
+#formReporte textarea,
+#formReporte select {
+  width: 100%;
+  min-height: 49px;
+  padding: 13px 15px;
+  border: 1px solid #d6e1ee;
+  border-radius: 12px;
+  background: #f8fafd;
+  color: var(--ah-text);
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+  transition:
+    border-color .2s,
+    box-shadow .2s,
+    background .2s;
+}
+
+#registro input:focus,
+#login input:focus,
+#formReporte input:focus,
+#formReporte textarea:focus,
+#formReporte select:focus {
+  border-color: var(--ah-blue);
+  background: white;
+  box-shadow: 0 0 0 4px rgba(23,105,180,.11);
+}
+
+#registro input::placeholder,
+#login input::placeholder,
+#formReporte input::placeholder,
+#formReporte textarea::placeholder {
+  color: #94a3b8;
+}
+
+#registro button[type="submit"],
+#login button[type="submit"] {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    #1769b4,
+    #0e4f8d
+  );
+  color: #fff;
+  font-size: 15px;
+  font-weight: 750;
+  cursor: pointer;
+  box-shadow: 0 9px 20px rgba(23,105,180,.2);
+  transition: .25s;
+}
+
+#registro button[type="submit"]:hover,
+#login button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 13px 25px rgba(23,105,180,.28);
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: not-allowed !important;
+}
+
+/* CAMBIAR CUENTA */
+
+#btnCambiarCuenta {
+  display: block;
+  width: min(470px, calc(100% - 32px));
+  margin: 12px auto 28px !important;
+  padding: 14px !important;
+  border: 1px solid #cddbeb !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  color: var(--ah-navy) !important;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s;
+}
+
+#btnCambiarCuenta:hover {
+  background: #eaf2fc !important;
+}
+
+/* ==========================================
+   PANEL CIUDADANO
+========================================== */
+
+#panelCiudadano {
+  width: min(1160px, calc(100% - 32px));
+  margin: 35px auto 65px;
+  padding: clamp(20px, 4vw, 42px);
+  border: 1px solid var(--ah-line);
+  border-radius: 26px;
+  background: white;
+  box-shadow: var(--ah-shadow);
+  animation: ahAparecer .45s ease both;
+}
+
+#panelCiudadano h1 {
+  margin: 0 0 12px;
+  color: var(--ah-navy);
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 800;
+  letter-spacing: -.8px;
+}
+
+#panelCiudadano h2 {
+  margin: 28px 0 15px;
+  color: var(--ah-navy);
+  font-size: 23px;
+  font-weight: 750;
+}
+
+#panelCiudadano p {
+  color: var(--ah-muted);
+  line-height: 1.65;
+}
+
+#nombreCiudadano {
+  color: var(--ah-blue);
+  font-weight: 800;
+}
+
+/* ==========================================
+   FORMULARIO DE NUEVO REPORTE
+========================================== */
+
+#formReporte {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 25px 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--ah-line);
+  border-radius: 20px;
+  background: #f8fafd;
+}
+
+#formReporte textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+#btnEnviarReporte {
+  min-height: 52px;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    #fbbf24,
+    #f59e0b
+  );
+  color: #382400;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 9px 20px rgba(245,158,11,.18);
+  transition: .25s;
+}
+
+#btnEnviarReporte:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 13px 24px rgba(245,158,11,.26);
+}
+
+/* ==========================================
+   BOTONES DEL PANEL
+========================================== */
+
+#btnActualizarReportes,
+#btnCerrarSesionCiudadano {
+  min-height: 45px;
+  padding: 12px 19px;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: .2s;
+}
+
+#btnActualizarReportes {
+  border: 1px solid #cbdff4;
+  background: #eaf3fe;
+  color: #145b9e;
+}
+
+#btnActualizarReportes:hover {
+  background: #dbeafe;
+}
+
+#btnCerrarSesionCiudadano {
+  border: 1px solid #fecaca;
+  background: #fff1f2;
+  color: #b91c1c;
+}
+
+#btnCerrarSesionCiudadano:hover {
+  background: #ffe4e6;
+}
+
+/* ==========================================
+   TARJETAS DE REPORTES
+========================================== */
+
+#listaMisReportes {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(265px, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.tarjeta-reporte {
+  position: relative;
+  padding: 25px;
+  border: 1px solid var(--ah-line);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(18,54,91,.06);
+  overflow: hidden;
+  transition: .25s;
+}
+
+.tarjeta-reporte::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: var(--ah-blue);
+}
+
+.tarjeta-reporte:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(18,54,91,.12);
+  border-color: #b6d4f1;
+}
+
+.tarjeta-reporte h3 {
+  margin: 0 0 15px;
+  color: var(--ah-navy);
+  font-size: 18px;
+}
+
+.tarjeta-reporte p {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta-reporte small {
+  display: block;
+  margin-top: 16px;
+  color: #94a3b8;
+}
+
+/* ==========================================
+   MENSAJES DEL SISTEMA
+========================================== */
+
+#mensaje:not(:empty) {
+  width: min(900px, calc(100% - 32px));
+  margin: 18px auto;
+  padding: 16px 20px;
+  border: 1px solid #bfdbfe;
+  border-radius: 13px;
+  background: #eff6ff;
+  text-align: center;
+  font-weight: 650;
+  box-shadow: 0 5px 18px rgba(23,105,180,.06);
+}
+
+/* ==========================================
+   ANIMACIONES
+========================================== */
+
+@keyframes ahAparecer {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   RESPONSIVE CIUDADANO
+========================================== */
+
+@media (max-width: 650px) {
+  #registro,
+  #login {
+    margin: 20px auto;
+    padding: 25px 21px;
+    border-radius: 18px;
+  }
+
+  #panelCiudadano {
+    margin-top: 20px;
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+
+  #formReporte {
+    padding: 20px 16px;
+  }
+
+  #listaMisReportes {
+    grid-template-columns: 1fr;
+  }
+
+  #btnActualizarReportes,
+  #btnCerrarSesionCiudadano {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* ==========================================
+   ALERTA HUAYCO 2026
+   DISEÑO MEJORADO DE REFUGIOS
+========================================== */
+
+/* CONTENEDOR PRINCIPAL */
+
+#refugiosCiudadano {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+  width: 100%;
+  margin: 20px 0 35px;
+}
+
+/* RESUMEN DE DISPONIBILIDAD */
+
+#refugiosCiudadano .refugios-resumen {
+  grid-column: 1 / -1;
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+  padding: 18px 22px;
+  background: #ffffff;
+  border: 1px solid #dbe5f0;
+  border-radius: 16px;
+  box-sizing: border-box;
+}
+
+#refugiosCiudadano .refugios-resumen p {
+  margin: 0;
+  color: #0b365b;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* TARJETAS DE REFUGIOS */
+
+#refugiosCiudadano > .tarjeta-reporte {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch;
+  gap: 12px;
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  margin: 0;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #dce6f0;
+  border-left: 5px solid #0876bd;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(13,49,83,.06);
+  overflow: hidden;
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+
+#refugiosCiudadano > .tarjeta-reporte:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(13,49,83,.12);
+}
+
+/* TITULOS */
+
+#refugiosCiudadano .tarjeta-reporte h3 {
+  margin: 0 0 5px;
+  padding: 0;
+  color: #082c4d;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* DIRECCION Y CAPACIDAD */
+
+#refugiosCiudadano .tarjeta-reporte p {
+  margin: 0;
+  padding: 0;
+  color: #506782;
+  font-size: 15px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+/* ETIQUETA DISPONIBLE */
+
+#refugiosCiudadano .tarjeta-reporte .status-pill {
+  display: inline-flex !important;
+  align-items: center;
+  align-self: flex-start;
+  position: static !important;
+  float: none !important;
+  width: auto !important;
+  max-width: 100%;
+  margin: 5px 0;
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: normal;
+}
+
+/* MENSAJE SIN COORDENADAS */
+
+#refugiosCiudadano .tarjeta-reporte small {
+  display: block;
+  margin: 0;
+  color: #7c8da5;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* BOTONES DE CADA REFUGIO */
+
+#refugiosCiudadano .tarjeta-reporte > .outline-btn {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  position: static !important;
+  float: none !important;
+  transform: none;
+  clear: both;
+  width: 100% !important;
+  min-height: 46px;
+  margin: 5px 0 0;
+  padding: 11px 14px;
+  box-sizing: border-box;
+  border: 1px solid #cbd9e9;
+  border-radius: 12px;
+  background: #f8fbff;
+  color: #0a3760;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none !important;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+#refugiosCiudadano .tarjeta-reporte > .outline-btn:hover {
+  background: #eaf4ff;
+  border-color: #0876bd;
+}
+
+/* BOTON ACTUALIZAR */
+
+#refugiosCiudadano .refugios-resumen button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-height: 44px;
+  padding: 11px 18px;
+  margin: 0;
+  border: 1px solid #cbd9e9;
+  border-radius: 11px;
+  background: #f8fbff;
+  color: #0b365b;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#refugiosCiudadano .refugios-resumen button:hover {
+  background: #eaf4ff;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+  #refugiosCiudadano {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+  #refugiosCiudadano {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  #refugiosCiudadano .refugios-resumen {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 16px;
+  }
+
+  #refugiosCiudadano .refugios-resumen button {
+    width: 100%;
+  }
+
+  #refugiosCiudadano > .tarjeta-reporte {
+    padding: 20px;
+  }
+
+  #refugiosCiudadano .tarjeta-reporte h3 {
+    font-size: 18px;
+  }
+}
+
+/* ==========================================
+   ALERTA HUAYCO 2026
+   CORRECCION DE FOTOGRAFIAS
+   SECCION MIS REPORTES
+========================================== */
+
+/* Evitar que las tarjetas se desborden */
+
+#listaMisReportes {
+  min-width: 0;
+  align-items: start;
+}
+
+#listaMisReportes > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#listaMisReportes .tarjeta-reporte {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Fotografias con tamaño controlado */
+
+#listaMisReportes .tarjeta-reporte img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 150px !important;
+  max-height: 150px !important;
+  object-fit: cover !important;
+  object-position: center;
+  border-radius: 10px;
+}
+
+/* Galerias de evidencias fotograficas */
+
+#listaMisReportes .tarjeta-reporte
+:is(
+  .galeria-evidencias,
+  .evidencias-reporte,
+  .fotos-reporte,
+  .galeria-fotos,
+  .reporte-evidencias,
+  .evidencias-fotos,
+  .contenedor-evidencias
+) {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(85px, 1fr));
+  gap: 9px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin-top: 12px;
+}
+
+/* Enlaces que contienen fotografias */
+
+#listaMisReportes
+.tarjeta-reporte a:has(> img) {
+  display: block;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Evitar desbordamientos internos */
+
+#listaMisReportes
+.tarjeta-reporte
+:is(img, a, div, figure) {
+  max-width: 100%;
+}
+
+/* No alterar las imagenes internas de Leaflet */
+
+#listaMisReportes
+.tarjeta-reporte
+.leaflet-container img {
+  width: auto !important;
+  height: auto !important;
+  max-height: none !important;
+  border-radius: 0;
+  object-fit: unset !important;
+}
+
+/* Adaptacion de fotografias a celulares */
+
+@media (max-width: 650px) {
+  #listaMisReportes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #listaMisReportes .tarjeta-reporte {
+    padding: 18px;
+  }
+
+  #listaMisReportes .tarjeta-reporte img {
+    height: 140px !important;
+    max-height: 140px !important;
+  }
+}
+
+/* ==========================================
+   FIN - ALERTA HUAYCO 2026
+========================================== */
