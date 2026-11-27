@@ -1,0 +1,22 @@
+﻿# Archivos compilados
+*.class
+target/
+
+# Dependencias
+node_modules/
+
+# Credenciales privadas
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Archivos temporales
+.temp/
+*.log
+
+# Configuracion local
+.vscode/
+.idea/
