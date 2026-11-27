@@ -1,0 +1,5 @@
+com.alertahuayco.backend
+com.alertahuayco.backend.config
+com.alertahuayco.backend.controller
+com.alertahuayco.backend.entity
+com.alertahuayco.backend.repository

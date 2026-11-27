@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.alertahuayco.backend"},{"l":"com.alertahuayco.backend.config"},{"l":"com.alertahuayco.backend.controller"},{"l":"com.alertahuayco.backend.entity"},{"l":"com.alertahuayco.backend.repository"}];updateSearchResults();
